@@ -1,0 +1,2122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>For Harshika Bunu ✨ — New Year 2027</title>
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #0a0612;
+      --bg-mid: #160a1f;
+      --gold: #f6c97a;
+      --gold-soft: #fde2a8;
+      --rose: #e89aa8;
+      --rose-deep: #b85d79;
+      --violet: #c4b5fd;
+      --text-main: #fdf6f0;
+      --text-muted: rgba(253, 246, 240, 0.76);
+      --text-dim: rgba(253, 246, 240, 0.48);
+      --glass-bg: rgba(22, 11, 32, 0.68);
+      --glass-border: rgba(232, 154, 168, 0.32);
+      --radius-card: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background: radial-gradient(circle at 50% 0%, #241033 0%, var(--bg-mid) 44%, var(--bg-base) 100%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px;
+      position: relative;
+    }
+
+    /* Top Glowing Progress Bar */
+    .top-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5px;
+      background: rgba(255, 240, 220, 0.08);
+      z-index: 30;
+      pointer-events: none;
+    }
+
+    .top-progress-fill {
+      height: 100%;
+      width: 5%;
+      background: linear-gradient(90deg, var(--gold-soft), var(--gold), var(--rose), var(--violet));
+      box-shadow: 0 0 14px rgba(246, 201, 122, 0.8);
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Soft Drifting Rose-Gold, Plum & Violet Bokeh Orbs */
+    .bokeh-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .bokeh {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(88px);
+      opacity: 0.36;
+      animation: floatOrb 22s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .bokeh-1 {
+      width: 340px;
+      height: 340px;
+      top: -90px;
+      left: -80px;
+      background: radial-gradient(circle, rgba(246, 201, 122, 0.82), rgba(184, 93, 121, 0.3) 65%, transparent);
+    }
+
+    .bokeh-2 {
+      width: 390px;
+      height: 390px;
+      bottom: -110px;
+      right: -90px;
+      background: radial-gradient(circle, rgba(232, 154, 168, 0.78), rgba(102, 42, 117, 0.38) 65%, transparent);
+      animation-duration: 26s;
+      animation-delay: -7s;
+    }
+
+    .bokeh-3 {
+      width: 280px;
+      height: 280px;
+      top: 38%;
+      left: 50%;
+      background: radial-gradient(circle, rgba(196, 181, 253, 0.42), transparent 70%);
+      opacity: 0.28;
+      animation-duration: 20s;
+      animation-delay: -11s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(26px, -22px, 0) scale(1.08); }
+      100% { transform: translate3d(-22px, 24px, 0) scale(0.95); }
+    }
+
+    /* Full-Screen Canvas for Sparkles & Fireworks */
+    #fxCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Fixed Top-Right Music Pill */
+    .music-pill {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 25;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: rgba(24, 12, 36, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(232, 154, 168, 0.38);
+      color: var(--gold-soft);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+      transition: transform 0.16s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .music-pill:hover {
+      background: rgba(40, 18, 56, 0.9);
+      border-color: rgba(246, 201, 122, 0.6);
+    }
+
+    .music-pill:active { transform: scale(0.95); }
+
+    .music-pill.playing {
+      border-color: var(--gold);
+      color: #fffaf2;
+      animation: musicPulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes musicPulse {
+      0%, 100% { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42), 0 0 12px rgba(246, 201, 122, 0.28); }
+      50% { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42), 0 0 24px rgba(232, 154, 168, 0.58); }
+    }
+
+    .music-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(253, 246, 240, 0.4);
+      transition: background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .music-pill.playing .music-dot {
+      background: var(--gold);
+      box-shadow: 0 0 10px var(--gold);
+    }
+
+    /* Main Frosted Glass Card */
+    .card {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      max-width: 440px;
+      border-radius: var(--radius-card);
+      background: var(--glass-bg);
+      backdrop-filter: blur(26px);
+      -webkit-backdrop-filter: blur(26px);
+      border: 1px solid var(--glass-border);
+      padding: 28px 24px 26px;
+      text-align: center;
+      box-shadow:
+        0 28px 80px rgba(0, 0, 0, 0.65),
+        0 0 50px rgba(232, 154, 168, 0.12),
+        inset 0 1px 0 rgba(255, 240, 220, 0.16);
+      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card.stage-20-overlay {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 32px);
+      max-width: 420px;
+      padding: 20px 20px 18px;
+      background: rgba(16, 8, 24, 0.64);
+      border-color: rgba(246, 201, 122, 0.38);
+    }
+
+    /* Subtle Stage Counter Pill */
+    .stage-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(246, 201, 122, 0.08);
+      border: 1px solid rgba(246, 201, 122, 0.24);
+      margin-bottom: 14px;
+    }
+
+    /* Stage Containers */
+    .stage {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .stage.active {
+      display: block;
+      animation: stageEnter 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes stageEnter {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Typography */
+    .serif-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(27px, 7vw, 35px);
+      font-weight: 600;
+      line-height: 1.15;
+      margin: 0 0 10px;
+      background: linear-gradient(135deg, #fffaf2 0%, var(--gold-soft) 55%, var(--rose) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .serif-title.italic { font-style: italic; }
+
+    .subtitle {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--text-muted);
+      margin: 0 0 20px;
+    }
+
+    .status-note {
+      min-height: 22px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-soft);
+      margin-top: 10px;
+    }
+
+    /* Buttons */
+    .cta-btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 20px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.25s ease, opacity 0.25s ease, background 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .cta-btn:active:not(:disabled) { transform: scale(0.97); }
+
+    .cta-gold {
+      background: linear-gradient(135deg, var(--gold-soft) 0%, var(--gold) 50%, var(--rose) 100%);
+      color: #1a0b1d;
+      box-shadow: 0 12px 30px rgba(246, 201, 122, 0.28);
+    }
+
+    .cta-gold:hover:not(:disabled) {
+      box-shadow: 0 14px 36px rgba(246, 201, 122, 0.44);
+      transform: translateY(-1px);
+    }
+
+    .cta-gold:disabled {
+      opacity: 0.44;
+      cursor: not-allowed;
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(253, 246, 240, 0.65);
+      box-shadow: none;
+    }
+
+    .cta-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(232, 154, 168, 0.3);
+      color: var(--gold-soft);
+    }
+
+    .cta-ghost:hover { background: rgba(255, 255, 255, 0.14); }
+
+    /* Stage 1: Glowing Entry Button */
+    .entry-btn-wrap {
+      padding: 16px 0 8px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .entry-glow-btn {
+      position: relative;
+      border: 1px solid rgba(255, 240, 220, 0.48);
+      border-radius: 999px;
+      padding: 16px 34px;
+      font-family: inherit;
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #1a0b1d;
+      background: linear-gradient(135deg, var(--gold-soft) 0%, var(--gold) 48%, var(--rose) 100%);
+      cursor: pointer;
+      box-shadow: 0 12px 34px rgba(246, 201, 122, 0.34), 0 0 28px rgba(232, 154, 168, 0.25);
+      animation: softGlowPulse 2.4s ease-in-out infinite;
+      transition: transform 0.18s ease, box-shadow 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .entry-glow-btn:hover { transform: translateY(-2px) scale(1.02); }
+    .entry-glow-btn:active { transform: scale(0.96); }
+
+    @keyframes softGlowPulse {
+      0%, 100% { box-shadow: 0 12px 34px rgba(246, 201, 122, 0.32), 0 0 24px rgba(232, 154, 168, 0.22); }
+      50% { box-shadow: 0 14px 42px rgba(246, 201, 122, 0.54), 0 0 42px rgba(232, 154, 168, 0.45); }
+    }
+
+    /* Interactive Arenas */
+    .arena {
+      position: relative;
+      width: 100%;
+      height: 210px;
+      border-radius: 18px;
+      background: radial-gradient(circle at 50% 35%, rgba(42, 20, 58, 0.65), rgba(10, 5, 18, 0.85));
+      border: 1px solid rgba(232, 154, 168, 0.22);
+      overflow: hidden;
+      margin-bottom: 14px;
+      touch-action: manipulation;
+    }
+
+    .catch-star {
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      border: none;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(253, 226, 168, 0.35) 0%, rgba(246, 201, 122, 0.08) 60%, transparent 75%);
+      color: var(--gold-soft);
+      font-size: 27px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      filter: drop-shadow(0 0 14px rgba(246, 201, 122, 0.9));
+      transition: transform 0.2s ease, opacity 0.25s ease;
+      animation: starDrift 4.2s ease-in-out infinite alternate;
+      touch-action: manipulation;
+    }
+
+    .catch-star.caught {
+      opacity: 0;
+      transform: scale(1.7);
+      pointer-events: none;
+    }
+
+    @keyframes starDrift {
+      0% { transform: translate(-8px, -10px) rotate(-10deg); }
+      100% { transform: translate(12px, 12px) rotate(12deg); }
+    }
+
+    /* Stage 3: Banter */
+    .banter-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 8px;
+      min-height: 112px;
+    }
+
+    /* Stage 4: Memory Spark Orbs */
+    .spark-orb-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin: 12px 0 14px;
+    }
+
+    .spark-orb-btn {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 1px solid rgba(246, 201, 122, 0.42);
+      background: radial-gradient(circle at 35% 35%, rgba(253, 226, 168, 0.45), rgba(184, 93, 121, 0.22));
+      color: #fffaf2;
+      font-size: 26px;
+      cursor: pointer;
+      box-shadow: 0 0 22px rgba(246, 201, 122, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .spark-orb-btn.revealed {
+      background: linear-gradient(135deg, var(--gold), var(--rose));
+      box-shadow: 0 0 28px rgba(246, 201, 122, 0.65);
+      transform: scale(1.06);
+    }
+
+    .truth-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+      min-height: 84px;
+    }
+
+    .truth-chip {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(246, 201, 122, 0.1);
+      border: 1px solid rgba(246, 201, 122, 0.32);
+      font-size: 13px;
+      color: var(--gold-soft);
+      animation: stageEnter 0.35s ease forwards;
+    }
+
+    /* Stage 5: Mood Check Pills */
+    .pill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .vibe-pill {
+      border: 1px solid rgba(246, 201, 122, 0.28);
+      border-radius: 999px;
+      background: rgba(255, 245, 235, 0.06);
+      color: var(--text-main);
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .vibe-pill.selected {
+      background: linear-gradient(135deg, var(--gold-soft), var(--rose));
+      color: #1a0b1d;
+      border-color: transparent;
+      box-shadow: 0 0 18px rgba(246, 201, 122, 0.4);
+      transform: scale(1.04);
+    }
+
+    /* Stage 6: 3 Wish Boxes */
+    .gift-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .gift-box {
+      border: 1px solid rgba(246, 201, 122, 0.25);
+      border-radius: 16px;
+      background: rgba(255, 245, 235, 0.05);
+      padding: 16px 8px;
+      color: var(--text-main);
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 112px;
+      transition: all 0.22s ease;
+      touch-action: manipulation;
+    }
+
+    .gift-box.opened {
+      background: linear-gradient(155deg, rgba(246, 201, 122, 0.16), rgba(232, 154, 168, 0.14));
+      border-color: var(--gold);
+      box-shadow: 0 0 22px rgba(246, 201, 122, 0.24);
+    }
+
+    .gift-icon { font-size: 28px; line-height: 1; }
+    .gift-label { font-size: 11.5px; font-weight: 700; color: var(--gold-soft); line-height: 1.3; }
+
+    /* Stage 7: Floating Heart */
+    .floating-heart-btn {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border: none;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 154, 168, 0.38), transparent 70%);
+      font-size: 38px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: left 0.4s cubic-bezier(0.22, 1, 0.36, 1), top 0.4s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s ease;
+      filter: drop-shadow(0 0 18px rgba(232, 154, 168, 0.9));
+      animation: starDrift 3.6s ease-in-out infinite alternate;
+      touch-action: manipulation;
+    }
+
+    .floating-heart-btn:active { transform: scale(0.84); }
+
+    /* Stage 8: Clear the Mist (3 orbs) */
+    .mist-grid {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      padding: 20px 10px;
+      margin-bottom: 12px;
+      border-radius: 18px;
+      background: rgba(12, 6, 20, 0.55);
+      border: 1px solid rgba(232, 154, 168, 0.2);
+    }
+
+    .mist-orb {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 240, 220, 0.38);
+      background: radial-gradient(circle at 35% 35%, rgba(255, 250, 242, 0.78), rgba(196, 181, 253, 0.38));
+      backdrop-filter: blur(8px);
+      cursor: pointer;
+      transition: transform 0.3s ease, opacity 0.35s ease;
+      box-shadow: 0 0 20px rgba(255, 240, 220, 0.28);
+      touch-action: manipulation;
+    }
+
+    .mist-orb.cleared {
+      opacity: 0;
+      transform: scale(1.5);
+      pointer-events: none;
+    }
+
+    .mist-reveal {
+      min-height: 28px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+    }
+
+    .mist-reveal.show { opacity: 1; }
+
+    /* Stage 9 & 12: Choice Cards */
+    .choice-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .choice-card {
+      width: 100%;
+      border: 1px solid rgba(232, 154, 168, 0.24);
+      border-radius: 16px;
+      background: rgba(255, 245, 235, 0.05);
+      color: var(--text-main);
+      padding: 14px 16px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      touch-action: manipulation;
+    }
+
+    .choice-card:hover, .choice-card.selected {
+      background: rgba(246, 201, 122, 0.14);
+      border-color: var(--gold);
+      box-shadow: 0 0 20px rgba(246, 201, 122, 0.22);
+    }
+
+    /* Stage 10: Bond Slider */
+    .bond-readout {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      margin: 6px 0 18px;
+      min-height: 40px;
+      transition: transform 0.25s ease;
+    }
+
+    .bond-readout.infinite {
+      transform: scale(1.06);
+      background: linear-gradient(135deg, var(--gold-soft), var(--rose), var(--violet));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .slider-wrap { padding: 8px 4px 24px; }
+
+    .bond-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 240, 220, 0.14);
+      outline: none;
+      cursor: pointer;
+    }
+
+    .bond-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-soft), var(--rose));
+      border: 2px solid #fffaf2;
+      box-shadow: 0 0 18px rgba(246, 201, 122, 0.78);
+      cursor: pointer;
+    }
+
+    /* Stage 11: Find the Lucky Golden Star */
+    .star-field {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 16px 8px;
+      border-radius: 18px;
+      background: radial-gradient(circle at 50% 40%, rgba(42, 20, 58, 0.65), rgba(10, 5, 18, 0.85));
+      border: 1px solid rgba(232, 154, 168, 0.2);
+      margin-bottom: 12px;
+    }
+
+    .field-star {
+      height: 56px;
+      border: none;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      color: rgba(253, 246, 240, 0.45);
+      font-size: 26px;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .field-star.golden {
+      color: #fde68a;
+      filter: drop-shadow(0 0 12px rgba(246, 201, 122, 0.95));
+      animation: softGlowPulse 1.8s ease-in-out infinite;
+    }
+
+    /* Stage 13: Vault Locks */
+    .lock-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin: 12px 0 16px;
+    }
+
+    .lock-btn {
+      width: 78px;
+      height: 88px;
+      border-radius: 18px;
+      border: 1px solid rgba(246, 201, 122, 0.28);
+      background: rgba(255, 245, 235, 0.06);
+      color: var(--gold-soft);
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 26px;
+      transition: all 0.22s ease;
+      touch-action: manipulation;
+    }
+
+    .lock-btn span { font-size: 12px; font-weight: 700; }
+
+    .lock-btn.unlocked {
+      background: linear-gradient(155deg, rgba(246, 201, 122, 0.24), rgba(232, 154, 168, 0.16));
+      border-color: var(--gold);
+      box-shadow: 0 0 22px rgba(246, 201, 122, 0.34);
+    }
+
+    /* Stage 14: Mirror of Compliments */
+    .mirror-box {
+      padding: 26px 18px;
+      border-radius: 18px;
+      background: radial-gradient(circle at 50% 25%, rgba(232, 154, 168, 0.16), rgba(12, 6, 20, 0.72));
+      border: 1px solid rgba(232, 154, 168, 0.36);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      line-height: 1.4;
+      color: var(--gold-soft);
+      min-height: 118px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      cursor: pointer;
+      box-shadow: inset 0 0 24px rgba(246, 201, 122, 0.08);
+      touch-action: manipulation;
+    }
+
+    /* Stage 15: Hold to Seal */
+    .hold-arena {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 6px 0;
+      user-select: none;
+    }
+
+    .hold-button {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      border: none;
+      background: radial-gradient(circle at 50% 42%, rgba(54, 24, 58, 0.94), rgba(20, 9, 28, 0.96));
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 0 36px rgba(246, 201, 122, 0.16);
+      touch-action: none;
+      transition: transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .hold-button.holding {
+      transform: scale(0.95);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 54px rgba(246, 201, 122, 0.38);
+    }
+
+    .ring-svg {
+      position: absolute;
+      inset: -8px;
+      width: 172px;
+      height: 172px;
+      transform: rotate(-90deg);
+      pointer-events: none;
+    }
+
+    .ring-bg { fill: none; stroke: rgba(255, 240, 220, 0.11); stroke-width: 4; }
+    .ring-progress {
+      fill: none;
+      stroke: url(#goldRoseGrad);
+      stroke-width: 4.5;
+      stroke-linecap: round;
+      stroke-dasharray: 496.37;
+      stroke-dashoffset: 496.37;
+      filter: drop-shadow(0 0 8px rgba(246, 201, 122, 0.68));
+    }
+
+    .heart-icon { font-size: 44px; line-height: 1; }
+    .hold-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--gold-soft);
+      text-transform: uppercase;
+    }
+
+    .sparkle-burst {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      pointer-events: none;
+      background: var(--gold-soft);
+      box-shadow: 0 0 10px var(--gold);
+      animation: sparkleOut 0.85s ease-out forwards;
+    }
+
+    @keyframes sparkleOut {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0; }
+    }
+
+    /* Stage 16: Secret Word */
+    .secret-card-text {
+      padding: 26px 18px;
+      margin: 8px 0 20px;
+      border-radius: 18px;
+      background: rgba(12, 6, 20, 0.62);
+      border: 1px solid rgba(232, 154, 168, 0.22);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      line-height: 1.55;
+      color: rgba(253, 246, 240, 0.58);
+    }
+
+    .secret-word {
+      color: var(--gold-soft);
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0 5px;
+      border-radius: 6px;
+      text-shadow: 0 0 14px rgba(246, 201, 122, 0.85);
+      display: inline-block;
+    }
+
+    /* Stage 17: Light the Lanterns */
+    .lantern-row {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      padding: 22px 0 12px;
+    }
+
+    .lantern-btn {
+      width: 76px;
+      height: 94px;
+      border: 1px solid rgba(246, 201, 122, 0.34);
+      border-radius: 20px;
+      background: rgba(255, 245, 235, 0.06);
+      font-size: 38px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s ease, box-shadow 0.3s ease;
+      touch-action: manipulation;
+    }
+
+    .lantern-btn span { font-size: 11px; color: var(--gold-soft); font-weight: 600; }
+
+    .lantern-btn.lit {
+      box-shadow: 0 0 34px rgba(246, 201, 122, 0.78);
+      border-color: var(--gold);
+      transform: translateY(-92px) scale(0.85);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Stage 18: Our Promise Site */
+    .promise-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 18px;
+      text-align: left;
+    }
+
+    .promise-card {
+      border-radius: 16px;
+      background: rgba(255, 245, 235, 0.045);
+      border: 1px solid rgba(232, 154, 168, 0.22);
+      overflow: hidden;
+      transition: border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .promise-card.opened {
+      background: rgba(246, 201, 122, 0.1);
+      border-color: rgba(246, 201, 122, 0.52);
+      box-shadow: 0 0 22px rgba(246, 201, 122, 0.16);
+    }
+
+    .promise-head {
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      touch-action: manipulation;
+    }
+
+    .promise-title { display: flex; align-items: center; gap: 10px; font-size: 13.8px; font-weight: 600; }
+
+    .promise-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.85);
+      flex-shrink: 0;
+    }
+
+    .promise-card.opened .promise-dot {
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(246, 201, 122, 0.95);
+    }
+
+    .promise-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--gold-soft);
+      border: 1px solid rgba(246, 201, 122, 0.24);
+    }
+
+    .promise-card.opened .promise-pill {
+      background: linear-gradient(135deg, var(--gold), var(--rose));
+      color: #1a0b1d;
+      border-color: transparent;
+    }
+
+    .promise-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), padding 0.35s ease;
+      padding: 0 14px;
+    }
+
+    .promise-card.opened .promise-body { max-height: 160px; padding: 0 14px 13px; }
+    .promise-body p {
+      margin: 0;
+      font-size: 13.2px;
+      line-height: 1.58;
+      color: rgba(253, 246, 240, 0.88);
+      border-top: 1px solid rgba(246, 201, 122, 0.14);
+      padding-top: 10px;
+    }
+
+    /* Stage 19: Auto-Typing Letter */
+    .letter-meta { display: flex; justify-content: flex-end; margin-bottom: 6px; }
+    .skip-link {
+      background: none;
+      border: none;
+      color: var(--text-dim);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 4px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .letter-box {
+      width: 100%;
+      height: 290px;
+      overflow-y: auto;
+      padding: 18px 16px;
+      margin-bottom: 18px;
+      border-radius: 16px;
+      background: rgba(9, 4, 15, 0.72);
+      border: 1px solid rgba(232, 154, 168, 0.28);
+      box-shadow: inset 0 2px 14px rgba(0, 0, 0, 0.48);
+      text-align: left;
+      font-size: 13.8px;
+      line-height: 1.72;
+      color: rgba(253, 246, 240, 0.94);
+      scroll-behavior: smooth;
+    }
+
+    .letter-box::-webkit-scrollbar { width: 5px; }
+    .letter-box::-webkit-scrollbar-thumb { background: rgba(232, 154, 168, 0.36); border-radius: 999px; }
+    .letter-box p { margin: 0; }
+    .letter-box p + p { margin-top: 12px; }
+    .letter-box .letter-opening { font-weight: 600; color: var(--gold-soft); }
+    .letter-box .letter-signoff { font-weight: 600; color: #f9cbd4; }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.08em;
+      background: var(--rose);
+      margin-left: 2px;
+      vertical-align: -0.18em;
+      border-radius: 2px;
+      box-shadow: 0 0 8px var(--rose);
+      animation: blinkCursor 0.8s steps(2, start) infinite;
+    }
+
+    @keyframes blinkCursor { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+    @media (max-width: 390px) {
+      .card { padding: 24px 18px 22px; }
+      .letter-box { height: 255px; font-size: 13.1px; }
+      .gift-grid { gap: 8px; }
+      .lock-btn { width: 68px; height: 78px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- UNCOMMENTED audio tag: upload music.mp3 to the same folder as index.html -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto" playsinline></audio>
+
+  <div class="top-progress-track" aria-hidden="true">
+    <div class="top-progress-fill" id="topProgressFill"></div>
+  </div>
+
+  <div class="bokeh-layer" aria-hidden="true">
+    <div class="bokeh bokeh-1"></div>
+    <div class="bokeh bokeh-2"></div>
+    <div class="bokeh bokeh-3"></div>
+  </div>
+
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+  <button type="button" class="music-pill" id="musicBtn" aria-label="Toggle music">
+    <span class="music-dot"></span>
+    <span id="musicLabel">Music Off</span>
+  </button>
+
+  <main class="card" id="mainCard">
+    <div class="stage-pill" id="stagePill">Stage 1 / 20</div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="goldRoseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fde2a8" />
+          <stop offset="50%" stop-color="#f6c97a" />
+          <stop offset="100%" stop-color="#e89aa8" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <!-- STAGE 1 -->
+    <section class="stage active" id="stage1">
+      <h1 class="serif-title">I Have a Surprise for You, Harshika Bunu ✨</h1>
+      <p class="subtitle">A 20-stage New Year 2027 journey made with love just for you.</p>
+      <div class="entry-btn-wrap">
+        <button type="button" class="entry-glow-btn" id="startBtn">Click on me, Bunu</button>
+      </div>
+    </section>
+
+    <!-- STAGE 2: Catch 3 Shooting Stars -->
+    <section class="stage" id="stage2">
+      <h1 class="serif-title">Catch 3 Shooting Stars</h1>
+      <p class="subtitle">Tap all 3 drifting glowing stars to light the sky.</p>
+      <div class="arena">
+        <button type="button" class="catch-star" style="top:18%; left:14%; animation-delay:0s;">✦</button>
+        <button type="button" class="catch-star" style="top:54%; left:62%; animation-delay:-1.2s;">★</button>
+        <button type="button" class="catch-star" style="top:24%; left:72%; animation-delay:-2.4s;">✧</button>
+      </div>
+      <div class="status-note" id="starCounter">0 / 3 caught</div>
+    </section>
+
+    <!-- STAGE 3: Who Has the Better Taste? -->
+    <section class="stage" id="stage3">
+      <h1 class="serif-title">Who Has the Better Taste?</h1>
+      <p class="subtitle">Be honest before we go any further.</p>
+      <div class="banter-box">
+        <button type="button" class="cta-btn cta-ghost" id="banterMeBtn">Me</button>
+        <button type="button" class="cta-btn cta-gold" id="banterBunuBtn">Bunu</button>
+      </div>
+      <div class="status-note" id="banterTease" style="color:var(--rose);"></div>
+    </section>
+
+    <!-- STAGE 4: Memory Spark (3 sweet sibling truths) -->
+    <section class="stage" id="stage4">
+      <h1 class="serif-title">Memory Spark</h1>
+      <p class="subtitle">Tap each glowing spark orb to reveal 3 sweet sibling truths.</p>
+      <div class="spark-orb-row">
+        <button type="button" class="spark-orb-btn" data-truth="You make ordinary days feel warm and lighter ✨">✦</button>
+        <button type="button" class="spark-orb-btn" data-truth="Blood doesn't define family — our bond proves it ❤️">✦</button>
+        <button type="button" class="spark-orb-btn" data-truth="I'm genuinely proud to call you my sister, Bunu 🫂">✦</button>
+      </div>
+      <div class="truth-list" id="truthList"></div>
+      <button type="button" class="cta-btn cta-gold" id="toStage5Btn" disabled>Reveal All 3 Truths</button>
+    </section>
+
+    <!-- STAGE 5: Mood Check -->
+    <section class="stage" id="stage5">
+      <h1 class="serif-title">Mood Check for 2027</h1>
+      <p class="subtitle">Pick your vibe badge for the new year.</p>
+      <div class="pill-grid">
+        <button type="button" class="vibe-pill">✨ Soft Peace</button>
+        <button type="button" class="vibe-pill">🚀 Big Wins</button>
+        <button type="button" class="vibe-pill">💖 Real Love</button>
+        <button type="button" class="vibe-pill">😂 Nonstop Laughs</button>
+      </div>
+      <button type="button" class="cta-btn cta-gold" id="toStage6Btn" disabled>Pick a vibe badge</button>
+    </section>
+
+    <!-- STAGE 6: Pick Your 2027 Wish Box -->
+    <section class="stage" id="stage6">
+      <h1 class="serif-title">Pick Your 2027 Wish Box</h1>
+      <p class="subtitle">Open all 3 glowing blessing boxes.</p>
+      <div class="gift-grid">
+        <button type="button" class="gift-box" data-gift="0" data-msg="Endless Peace 🕊️">
+          <span class="gift-icon">🎁</span>
+          <span class="gift-label">Box 1</span>
+        </button>
+        <button type="button" class="gift-box" data-gift="1" data-msg="Unstoppable Success 🚀">
+          <span class="gift-icon">🎁</span>
+          <span class="gift-label">Box 2</span>
+        </button>
+        <button type="button" class="gift-box" data-gift="2" data-msg="Pure Happiness ✨">
+          <span class="gift-icon">🎁</span>
+          <span class="gift-label">Box 3</span>
+        </button>
+      </div>
+      <button type="button" class="cta-btn cta-gold" id="toStage7Btn" disabled>Open All 3 Boxes</button>
+    </section>
+
+    <!-- STAGE 7: Catch the Floating Heart -->
+    <section class="stage" id="stage7">
+      <h1 class="serif-title">Catch the Floating Heart</h1>
+      <p class="subtitle">Tap the gently drifting heart to continue.</p>
+      <div class="arena">
+        <button type="button" class="floating-heart-btn" id="floatingHeart" style="top:38%; left:42%;">💖</button>
+      </div>
+      <div class="status-note" id="heartStatus">Tap the glowing heart ✨</div>
+    </section>
+
+    <!-- STAGE 8: Clear the Mist -->
+    <section class="stage" id="stage8">
+      <h1 class="serif-title">Clear the Mist</h1>
+      <p class="subtitle">Tap all 3 misty orbs to reveal a warm message.</p>
+      <div class="mist-grid">
+        <button type="button" class="mist-orb" aria-label="Mist orb 1"></button>
+        <button type="button" class="mist-orb" aria-label="Mist orb 2"></button>
+        <button type="button" class="mist-orb" aria-label="Mist orb 3"></button>
+      </div>
+      <div class="mist-reveal" id="mistReveal">"You deserve soft mornings and loud laughter in 2027."</div>
+      <button type="button" class="cta-btn cta-gold" id="toStage9Btn" disabled>Clear All 3 Orbs</button>
+    </section>
+
+    <!-- STAGE 9: Sibling Superpower -->
+    <section class="stage" id="stage9">
+      <h1 class="serif-title">Pick Your Sibling Superpower</h1>
+      <p class="subtitle">Choose the energy you carry into 2027.</p>
+      <div class="choice-list">
+        <button type="button" class="choice-card">👑 Main Character Energy</button>
+        <button type="button" class="choice-card">🌙 Calm Under Every Storm</button>
+        <button type="button" class="choice-card">🔥 Unstoppable Heart</button>
+      </div>
+    </section>
+
+    <!-- STAGE 10: Rate Our Bond -->
+    <section class="stage" id="stage10">
+      <h1 class="serif-title">Rate Our Bond</h1>
+      <p class="subtitle">Slide to measure what we share.</p>
+      <div class="bond-readout" id="bondReadout">50%</div>
+      <div class="slider-wrap">
+        <input type="range" min="0" max="100" value="50" class="bond-slider" id="bondSlider" aria-label="Rate our bond" />
+      </div>
+      <button type="button" class="cta-btn cta-gold" id="toStage11Btn" disabled>Continue</button>
+    </section>
+
+    <!-- STAGE 11: Find the Lucky Golden Star -->
+    <section class="stage" id="stage11">
+      <h1 class="serif-title">Find the Lucky Golden Star</h1>
+      <p class="subtitle">Tap the shining golden star among the twinkling stars.</p>
+      <div class="star-field">
+        <button type="button" class="field-star">✦</button>
+        <button type="button" class="field-star">✧</button>
+        <button type="button" class="field-star">✦</button>
+        <button type="button" class="field-star">✧</button>
+        <button type="button" class="field-star">✧</button>
+        <button type="button" class="field-star golden" id="luckyGoldenStar">🌟</button>
+        <button type="button" class="field-star">✦</button>
+        <button type="button" class="field-star">✧</button>
+      </div>
+      <div class="status-note" id="luckyStatus">Spot the golden glow ✨</div>
+    </section>
+
+    <!-- STAGE 12: Two Truths & One Smile -->
+    <section class="stage" id="stage12">
+      <h1 class="serif-title">Two Truths & One Smile</h1>
+      <p class="subtitle">Tap cards to reveal every note.</p>
+      <div class="choice-list">
+        <button type="button" class="choice-card truth-reveal-btn" data-msg="Truth: You're irreplaceable as a sister ❤️">Tap to reveal card 1</button>
+        <button type="button" class="choice-card truth-reveal-btn" data-msg="Truth: 2027 is going to be your brightest year ✨">Tap to reveal card 2</button>
+        <button type="button" class="choice-card truth-reveal-btn" data-msg="Smile: You're officially stuck with me forever 😄">Tap to reveal card 3</button>
+      </div>
+      <button type="button" class="cta-btn cta-gold" id="toStage13Btn" disabled>Reveal All 3 Cards</button>
+    </section>
+
+    <!-- STAGE 13: Unlock the Vault (1 -> 2 -> 3) -->
+    <section class="stage" id="stage13">
+      <h1 class="serif-title">Unlock the Vault</h1>
+      <p class="subtitle">Tap the locks in order (1 → 2 → 3).</p>
+      <div class="lock-row">
+        <button type="button" class="lock-btn" data-lock="1">🔒<span>1</span></button>
+        <button type="button" class="lock-btn" data-lock="2">🔒<span>2</span></button>
+        <button type="button" class="lock-btn" data-lock="3">🔒<span>3</span></button>
+      </div>
+      <div class="status-note" id="vaultStatus"></div>
+    </section>
+
+    <!-- STAGE 14: Mirror of Compliments -->
+    <section class="stage" id="stage14">
+      <h1 class="serif-title">Mirror of Compliments</h1>
+      <p class="subtitle">Tap the mirror to cycle sweet compliments for Harshika Bunu.</p>
+      <div class="mirror-box" id="mirrorBox" role="button" tabindex="0">Tap to see a truth ✨</div>
+      <button type="button" class="cta-btn cta-gold" id="toStage15Btn" disabled>See 3 Compliments</button>
+    </section>
+
+    <!-- STAGE 15: Hold to Seal the Bond -->
+    <section class="stage" id="stage15">
+      <h1 class="serif-title">Hold to Seal the Bond</h1>
+      <p class="subtitle">A gentle 2-second hold to lock this bond forever.</p>
+      <div class="hold-arena" id="holdArena15">
+        <button type="button" class="hold-button" id="holdBtn15" aria-label="Hold to seal the bond forever">
+          <svg class="ring-svg" viewBox="0 0 172 172" aria-hidden="true">
+            <circle class="ring-bg" cx="86" cy="86" r="79"></circle>
+            <circle class="ring-progress" id="ringProgress15" cx="86" cy="86" r="79"></circle>
+          </svg>
+          <span class="heart-icon">💖</span>
+          <span class="hold-label">Seal It Forever</span>
+        </button>
+      </div>
+      <div class="status-note" id="holdStatus15"></div>
+    </section>
+
+    <!-- STAGE 16: A Little Secret -->
+    <section class="stage" id="stage16">
+      <h1 class="serif-title">A Little Secret</h1>
+      <div class="secret-card-text">
+        No matter how the years change,<br />
+        some bonds are meant to stay<br />
+        <span class="secret-word" id="secretWord" role="button" tabindex="0">Always</span>.
+      </div>
+      <p class="subtitle" style="margin-bottom:0;">Tap the glowing word above.</p>
+    </section>
+
+    <!-- STAGE 17: Light the Lanterns -->
+    <section class="stage" id="stage17">
+      <h1 class="serif-title">Light the Lanterns</h1>
+      <p class="subtitle">Tap all 3 sky lanterns to release them into 2027.</p>
+      <div class="lantern-row">
+        <button type="button" class="lantern-btn">🏮<span>Peace</span></button>
+        <button type="button" class="lantern-btn">🏮<span>Dreams</span></button>
+        <button type="button" class="lantern-btn">🏮<span>Joy</span></button>
+      </div>
+      <div class="status-note" id="lanternCounter">0 / 3 released</div>
+    </section>
+
+    <!-- STAGE 18: Our Promise Site -->
+    <section class="stage" id="stage18">
+      <h1 class="serif-title">Our Promise Site</h1>
+      <p class="subtitle">Tap each sibling promise to lock it in for 2027.</p>
+      <div class="promise-list">
+        <div class="promise-card" data-p="0">
+          <button type="button" class="promise-head">
+            <span class="promise-title"><span class="promise-dot"></span>Always have your back</span>
+            <span class="promise-pill">Open</span>
+          </button>
+          <div class="promise-body">
+            <p>Even when we tease each other or disagree, I will always protect your smile and stand firmly on your side.</p>
+          </div>
+        </div>
+        <div class="promise-card" data-p="1">
+          <button type="button" class="promise-head">
+            <span class="promise-title"><span class="promise-dot"></span>Never let you feel alone</span>
+            <span class="promise-pill">Open</span>
+          </button>
+          <div class="promise-body">
+            <p>Whenever life feels heavy in 2027, remember you never have to carry it silently. Your brother is always one call away.</p>
+          </div>
+        </div>
+        <div class="promise-card" data-p="2">
+          <button type="button" class="promise-head">
+            <span class="promise-title"><span class="promise-dot"></span>Always celebrate your wins</span>
+            <span class="promise-pill">Open</span>
+          </button>
+          <div class="promise-body">
+            <p>Blood doesn't define family. I'll always be your loudest cheerleader for every dream you chase, Harshika Bunu.</p>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="cta-btn cta-gold" id="toStage19Btn" disabled>Seal Our Promises 🔒</button>
+    </section>
+
+    <!-- STAGE 19: Dear Harshika Bunu, (Auto-Typing Letter) -->
+    <section class="stage" id="stage19">
+      <h1 class="serif-title italic">Dear Harshika Bunu,</h1>
+      <div class="letter-meta">
+        <button type="button" class="skip-link" id="skipTypingBtn">Skip Animation</button>
+      </div>
+      <div class="letter-box" id="letterBox"></div>
+      <button type="button" class="cta-btn cta-gold" id="lightUpBtn">Light Up 2027 🎆</button>
+    </section>
+
+    <!-- STAGE 20: Light Up 2027 Fireworks Sky -->
+    <section class="stage" id="stage20">
+      <h1 class="serif-title">Light Up 2027 🎆</h1>
+      <p class="subtitle" style="margin-bottom:14px;">Tap anywhere on the sky to burst crackers, Harshika Bunu ✨</p>
+      <button type="button" class="cta-btn cta-ghost" id="replayBtn">Replay Journey</button>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------
+       * Robust AudioController
+       * Tries #bgMusic (music.mp3) first; automatically falls back to a
+       * dreamy Web Audio API ambient pad & chime generator if unavailable.
+       * Never throws unhandled promise rejections.
+       * ---------------------------------------------------------------- */
+      var AudioController = (function () {
+        var bgMusic = document.getElementById('bgMusic');
+        var musicBtn = document.getElementById('musicBtn');
+        var musicLabel = document.getElementById('musicLabel');
+
+        var isPlaying = false;
+        var usingFallback = false;
+        var audioCtx = null;
+        var masterGain = null;
+        var padTimer = null;
+        var chordIndex = 0;
+
+        // Warm, dreamy pentatonic/ambient harmonic chords (Hz)
+        var chords = [
+          [261.63, 329.63, 392.00, 493.88], // Cmaj7
+          [220.00, 261.63, 329.63, 392.00], // Am7
+          [174.61, 220.00, 261.63, 329.63], // Fmaj7
+          [196.00, 246.94, 293.66, 392.00]  // G6
+        ];
+
+        function updateUI() {
+          if (isPlaying) {
+            musicBtn.classList.add('playing');
+            musicLabel.textContent = 'Music On';
+          } else {
+            musicBtn.classList.remove('playing');
+            musicLabel.textContent = 'Music Off';
+          }
+        }
+
+        function ensureContext() {
+          if (!audioCtx) {
+            var Ctx = window.AudioContext || window.webkitAudioContext;
+            if (!Ctx) return null;
+            audioCtx = new Ctx();
+            masterGain = audioCtx.createGain();
+            masterGain.gain.value = 0.22;
+            masterGain.connect(audioCtx.destination);
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume().catch(function () {});
+          }
+          return audioCtx;
+        }
+
+        function playAmbientChord() {
+          if (!isPlaying || !usingFallback) return;
+          var ctx = ensureContext();
+          if (!ctx || !masterGain) return;
+
+          var now = ctx.currentTime;
+          var notes = chords[chordIndex % chords.length];
+          chordIndex += 1;
+
+          notes.forEach(function (freq, i) {
+            try {
+              var osc = ctx.createOscillator();
+              var gain = ctx.createGain();
+              osc.type = i === 0 ? 'sine' : 'triangle';
+              osc.frequency.setValueAtTime(freq, now);
+
+              gain.gain.setValueAtTime(0.0001, now);
+              gain.gain.exponentialRampToValueAtTime(i === 0 ? 0.14 : 0.06, now + 1.1);
+              gain.gain.exponentialRampToValueAtTime(0.0001, now + 4.4);
+
+              osc.connect(gain);
+              gain.connect(masterGain);
+              osc.start(now);
+              osc.stop(now + 4.6);
+            } catch (e) {}
+          });
+
+          // Gentle high chime sparkle
+          try {
+            var chime = ctx.createOscillator();
+            var cGain = ctx.createGain();
+            chime.type = 'sine';
+            chime.frequency.setValueAtTime(notes[notes.length - 1] * 2, now + 0.6);
+            cGain.gain.setValueAtTime(0.0001, now + 0.6);
+            cGain.gain.exponentialRampToValueAtTime(0.045, now + 0.68);
+            cGain.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
+            chime.connect(cGain);
+            cGain.connect(masterGain);
+            chime.start(now + 0.6);
+            chime.stop(now + 2.5);
+          } catch (e) {}
+        }
+
+        function startFallback() {
+          usingFallback = true;
+          isPlaying = true;
+          updateUI();
+          ensureContext();
+          if (padTimer) clearInterval(padTimer);
+          playAmbientChord();
+          padTimer = setInterval(playAmbientChord, 3800);
+        }
+
+        function stopAll() {
+          isPlaying = false;
+          if (padTimer) {
+            clearInterval(padTimer);
+            padTimer = null;
+          }
+          if (bgMusic) {
+            try { bgMusic.pause(); } catch (e) {}
+          }
+          updateUI();
+        }
+
+        function start() {
+          if (isPlaying) return;
+
+          if (!bgMusic || usingFallback) {
+            startFallback();
+            return;
+          }
+
+          try {
+            bgMusic.volume = 0.6;
+            var p = bgMusic.play();
+            if (p && typeof p.then === 'function') {
+              p.then(function () {
+                isPlaying = true;
+                usingFallback = false;
+                updateUI();
+              }).catch(function () {
+                // Missing music.mp3, 404, or decode error -> seamless fallback
+                startFallback();
+              });
+            } else {
+              isPlaying = true;
+              usingFallback = false;
+              updateUI();
+            }
+          } catch (err) {
+            startFallback();
+          }
+        }
+
+        function toggle() {
+          if (isPlaying) stopAll();
+          else start();
+        }
+
+        if (bgMusic) {
+          bgMusic.addEventListener('error', function () {
+            if (isPlaying && !usingFallback) startFallback();
+          });
+        }
+
+        musicBtn.addEventListener('click', toggle);
+
+        return {
+          start: start,
+          stop: stopAll,
+          toggle: toggle
+        };
+      })();
+
+      /* ----------------------------------------------------------------
+       * Main 20-Stage Application
+       * ---------------------------------------------------------------- */
+      document.addEventListener('DOMContentLoaded', function () {
+        var TOTAL_STAGES = 20;
+        var CIRCUMFERENCE = 2 * Math.PI * 79;
+
+        var mainCard = document.getElementById('mainCard');
+        var topProgressFill = document.getElementById('topProgressFill');
+        var stagePill = document.getElementById('stagePill');
+        var stages = [];
+        for (var i = 1; i <= TOTAL_STAGES; i++) {
+          stages.push(document.getElementById('stage' + i));
+        }
+
+        var fireworksMode = false;
+
+        /* Heartfelt New Year 2027 Letter for Harshika Bunu */
+        var letterParagraphs = [
+          {
+            text: "As we step into 2027, I just want to remind you how special you are to me and how grateful I am to have you in my life ❤️ We may not be connected by blood, but honestly that doesn't make our bond any less meaningful — because sometimes life gives us people who become family by heart, and you're one of those people for me 🥹❤️",
+            cls: 'letter-opening'
+          },
+          {
+            text: "I wish this new year brings you endless happiness, peace, success, and countless reasons to smile. May every dream you're silently working for come true, and may you never have to question your worth or feel like you're not enough.",
+            cls: ''
+          },
+          {
+            text: "No matter how difficult life gets, I hope you always find the strength to overcome every challenge. Never let anyone make you feel small or doubt yourself. You deserve genuine happiness, respect, love, and all the beautiful things this world has to offer.",
+            cls: ''
+          },
+          {
+            text: "And please never think that you're alone. You have someone who genuinely wishes the best for you and will always be proud to see you succeed. I may not be your brother by blood, but I'll always consider you my sister by heart ❤️",
+            cls: ''
+          },
+          {
+            text: "Thank you for being a part of my life and making this bond so special. I hope we continue making beautiful memories together and our bond only gets stronger with every passing year.",
+            cls: ''
+          },
+          {
+            text: "Stay happy, stay blessed, keep smiling, and never change the beautiful person you are.",
+            cls: ''
+          },
+          {
+            text: "Happy New Year 2027, Harshika Bunu ❤️🫂 May this year be one of the best chapters of your life and may God protect you from every negativity and bless you with everything you deserve ❤️✨",
+            cls: 'letter-signoff'
+          }
+        ];
+
+        /* ----------------------------------------------------------------
+         * Full-Screen Canvas: Ambient Sparkles + Interactive Fireworks
+         * ---------------------------------------------------------------- */
+        var canvas = document.getElementById('fxCanvas');
+        var ctx = canvas.getContext('2d');
+        var W = 0;
+        var H = 0;
+        var stars = [];
+        var rockets = [];
+        var sparks = [];
+        var autoLaunchTick = 0;
+        var fwPalette = ['#fde2a8', '#f6c97a', '#e89aa8', '#f9a8d4', '#c4b5fd', '#fff7ed'];
+
+        function resizeCanvas() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        for (var s = 0; s < 52; s++) {
+          stars.push({
+            x: Math.random() * W,
+            y: Math.random() * H,
+            r: 0.7 + Math.random() * 1.6,
+            vy: -0.14 - Math.random() * 0.25,
+            alpha: 0.18 + Math.random() * 0.56,
+            phase: Math.random() * Math.PI * 2
+          });
+        }
+
+        function createBurst(x, y) {
+          var count = 42 + Math.floor(Math.random() * 24);
+          var primary = fwPalette[Math.floor(Math.random() * fwPalette.length)];
+          for (var j = 0; j < count; j++) {
+            var angle = (Math.PI * 2 * j) / count + (Math.random() - 0.5) * 0.22;
+            var speed = 1.4 + Math.random() * 4.4;
+            sparks.push({
+              x: x, y: y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed,
+              px: x, py: y, life: 1, decay: 0.011 + Math.random() * 0.013,
+              size: 1.5 + Math.random() * 2.1,
+              color: Math.random() < 0.7 ? primary : fwPalette[Math.floor(Math.random() * fwPalette.length)]
+            });
+          }
+        }
+
+        function launchRocket() {
+          rockets.push({
+            x: W * 0.12 + Math.random() * W * 0.76,
+            y: H + 10,
+            targetY: H * 0.12 + Math.random() * H * 0.42,
+            vy: -(6.8 + Math.random() * 3.2),
+            color: fwPalette[Math.floor(Math.random() * fwPalette.length)]
+          });
+        }
+
+        window.addEventListener('pointerdown', function (e) {
+          if (!fireworksMode) return;
+          if (e.target && e.target.closest && e.target.closest('button')) return;
+          createBurst(e.clientX, e.clientY);
+        });
+
+        function renderCanvas() {
+          ctx.clearRect(0, 0, W, H);
+          for (var i = 0; i < stars.length; i++) {
+            var st = stars[i];
+            st.y += st.vy;
+            st.phase += 0.024;
+            if (st.y < -10) { st.y = H + 10; st.x = Math.random() * W; }
+            var a = st.alpha * (0.5 + 0.5 * Math.sin(st.phase));
+            ctx.fillStyle = 'rgba(253, 226, 168, ' + a.toFixed(3) + ')';
+            ctx.beginPath();
+            ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          if (fireworksMode) {
+            autoLaunchTick += 1;
+            if (autoLaunchTick % 42 === 0) launchRocket();
+          }
+
+          for (var r = rockets.length - 1; r >= 0; r--) {
+            var rk = rockets[r];
+            rk.y += rk.vy;
+            ctx.fillStyle = rk.color;
+            ctx.beginPath();
+            ctx.arc(rk.x, rk.y, 2.2, 0, Math.PI * 2);
+            ctx.fill();
+            if (rk.y <= rk.targetY) { createBurst(rk.x, rk.y); rockets.splice(r, 1); }
+          }
+
+          for (var k = sparks.length - 1; k >= 0; k--) {
+            var sp = sparks[k];
+            sp.px = sp.x; sp.py = sp.y; sp.x += sp.vx; sp.y += sp.vy;
+            sp.vy += 0.048; sp.vx *= 0.986; sp.life -= sp.decay;
+            if (sp.life <= 0) { sparks.splice(k, 1); continue; }
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, sp.life);
+            ctx.strokeStyle = sp.color;
+            ctx.lineWidth = sp.size;
+            ctx.lineCap = 'round';
+            ctx.shadowBlur = 10;
+            ctx.shadowColor = sp.color;
+            ctx.beginPath();
+            ctx.moveTo(sp.px, sp.py);
+            ctx.lineTo(sp.x, sp.y);
+            ctx.stroke();
+            ctx.restore();
+          }
+          requestAnimationFrame(renderCanvas);
+        }
+        renderCanvas();
+
+        function spawnBurst(container, count) {
+          for (var b = 0; b < count; b++) {
+            var el = document.createElement('span');
+            el.className = 'sparkle-burst';
+            var angle = Math.random() * Math.PI * 2;
+            var dist = 54 + Math.random() * 48;
+            el.style.left = '50%';
+            el.style.top = '50%';
+            el.style.setProperty('--dx', (Math.cos(angle) * dist).toFixed(1) + 'px');
+            el.style.setProperty('--dy', (Math.sin(angle) * dist).toFixed(1) + 'px');
+            container.appendChild(el);
+            (function (node) {
+              setTimeout(function () { if (node.parentNode) node.parentNode.removeChild(node); }, 880);
+            })(el);
+          }
+        }
+
+        /* ----------------------------------------------------------------
+         * Stage Navigation
+         * ---------------------------------------------------------------- */
+        function goToStage(num) {
+          fireworksMode = (num === 20);
+          topProgressFill.style.width = ((num / TOTAL_STAGES) * 100) + '%';
+          stagePill.textContent = 'Stage ' + num + ' / ' + TOTAL_STAGES;
+
+          if (num === 20) {
+            mainCard.classList.add('stage-20-overlay');
+            createBurst(W * 0.25, H * 0.26);
+            createBurst(W * 0.75, H * 0.24);
+          } else {
+            mainCard.classList.remove('stage-20-overlay');
+          }
+
+          stages.forEach(function (el, idx) {
+            el.classList.toggle('active', idx + 1 === num);
+          });
+
+          if (num === 19) startTypewriter();
+        }
+
+        /* STAGE 1: Starts music + enters Stage 2 */
+        document.getElementById('startBtn').addEventListener('click', function () {
+          AudioController.start();
+          goToStage(2);
+        });
+
+        /* STAGE 2: Catch 3 Shooting Stars */
+        var catchStars = document.querySelectorAll('.catch-star');
+        var starCounter = document.getElementById('starCounter');
+        var caughtCount = 0;
+        catchStars.forEach(function (star) {
+          star.addEventListener('click', function () {
+            if (star.classList.contains('caught')) return;
+            star.classList.add('caught');
+            caughtCount += 1;
+            starCounter.textContent = caughtCount + ' / 3 caught';
+            if (caughtCount >= 3) setTimeout(function () { goToStage(3); }, 450);
+          });
+        });
+
+        /* STAGE 3: Who Has the Better Taste? */
+        var banterMeBtn = document.getElementById('banterMeBtn');
+        var banterTease = document.getElementById('banterTease');
+        var teases = ['Nice try! Tap Bunu instead 😄', 'Nope, it dodged you!', 'Everyone knows it\'s Bunu ✨'];
+        var teaseIdx = 0;
+        banterMeBtn.addEventListener('click', function () {
+          var dx = (Math.random() < 0.5 ? -1 : 1) * (18 + Math.random() * 22);
+          var dy = (Math.random() - 0.5) * 14;
+          banterMeBtn.style.transform = 'translate(' + dx.toFixed(0) + 'px, ' + dy.toFixed(0) + 'px)';
+          banterTease.textContent = teases[teaseIdx % teases.length];
+          teaseIdx += 1;
+        });
+        document.getElementById('banterBunuBtn').addEventListener('click', function () {
+          banterTease.textContent = '';
+          goToStage(4);
+        });
+
+        /* STAGE 4: Memory Spark */
+        var sparkOrbs = document.querySelectorAll('.spark-orb-btn');
+        var truthList = document.getElementById('truthList');
+        var toStage5Btn = document.getElementById('toStage5Btn');
+        var truthsRevealed = 0;
+        sparkOrbs.forEach(function (orb) {
+          orb.addEventListener('click', function () {
+            if (orb.classList.contains('revealed')) return;
+            orb.classList.add('revealed');
+            orb.textContent = '💖';
+            var chip = document.createElement('div');
+            chip.className = 'truth-chip';
+            chip.textContent = orb.getAttribute('data-truth');
+            truthList.appendChild(chip);
+            truthsRevealed += 1;
+            if (truthsRevealed === 3) {
+              toStage5Btn.disabled = false;
+              toStage5Btn.textContent = 'Continue ✨';
+            }
+          });
+        });
+        toStage5Btn.addEventListener('click', function () { goToStage(5); });
+
+        /* STAGE 5: Mood Check */
+        var vibePills = document.querySelectorAll('.vibe-pill');
+        var toStage6Btn = document.getElementById('toStage6Btn');
+        vibePills.forEach(function (pill) {
+          pill.addEventListener('click', function () {
+            pill.classList.toggle('selected');
+            var any = document.querySelectorAll('.vibe-pill.selected').length > 0;
+            toStage6Btn.disabled = !any;
+            toStage6Btn.textContent = any ? 'Lock In My 2027 Vibe ✨' : 'Pick a vibe badge';
+          });
+        });
+        toStage6Btn.addEventListener('click', function () { goToStage(6); });
+
+        /* STAGE 6: Pick Your 2027 Wish Box */
+        var giftBoxes = document.querySelectorAll('.gift-box');
+        var toStage7Btn = document.getElementById('toStage7Btn');
+        var giftsOpened = [false, false, false];
+        giftBoxes.forEach(function (box, idx) {
+          box.addEventListener('click', function () {
+            if (giftsOpened[idx]) return;
+            giftsOpened[idx] = true;
+            box.classList.add('opened');
+            box.querySelector('.gift-icon').textContent = '✨';
+            box.querySelector('.gift-label').textContent = box.getAttribute('data-msg');
+            if (giftsOpened.every(Boolean)) {
+              toStage7Btn.disabled = false;
+              toStage7Btn.textContent = 'Claim All Blessings & Continue';
+            }
+          });
+        });
+        toStage7Btn.addEventListener('click', function () { goToStage(7); });
+
+        /* STAGE 7: Catch the Floating Heart */
+        var floatingHeart = document.getElementById('floatingHeart');
+        var heartStatus = document.getElementById('heartStatus');
+        floatingHeart.addEventListener('click', function () {
+          heartStatus.textContent = 'Caught! 💖';
+          setTimeout(function () { goToStage(8); }, 420);
+        });
+
+        /* STAGE 8: Clear the Mist */
+        var mistOrbs = document.querySelectorAll('.mist-orb');
+        var mistReveal = document.getElementById('mistReveal');
+        var toStage9Btn = document.getElementById('toStage9Btn');
+        var mistCleared = 0;
+        mistOrbs.forEach(function (orb) {
+          orb.addEventListener('click', function () {
+            if (orb.classList.contains('cleared')) return;
+            orb.classList.add('cleared');
+            mistCleared += 1;
+            if (mistCleared === 3) {
+              mistReveal.classList.add('show');
+              toStage9Btn.disabled = false;
+              toStage9Btn.textContent = 'Continue ✨';
+            }
+          });
+        });
+        toStage9Btn.addEventListener('click', function () { goToStage(9); });
+
+        /* STAGE 9: Sibling Superpower */
+        document.querySelectorAll('#stage9 .choice-card').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            btn.classList.add('selected');
+            setTimeout(function () { goToStage(10); }, 340);
+          });
+        });
+
+        /* STAGE 10: Rate Our Bond */
+        var bondSlider = document.getElementById('bondSlider');
+        var bondReadout = document.getElementById('bondReadout');
+        var toStage11Btn = document.getElementById('toStage11Btn');
+        function snapBondInfinite() {
+          bondSlider.value = '100';
+          bondReadout.textContent = '∞ Infinite Bond';
+          bondReadout.classList.add('infinite');
+          toStage11Btn.disabled = false;
+        }
+        bondSlider.addEventListener('input', function () {
+          if (Number(bondSlider.value) >= 72) snapBondInfinite();
+          else bondReadout.textContent = bondSlider.value + '%';
+        });
+        bondSlider.addEventListener('change', snapBondInfinite);
+        toStage11Btn.addEventListener('click', function () { goToStage(11); });
+
+        /* STAGE 11: Find the Lucky Golden Star */
+        var luckyStatus = document.getElementById('luckyStatus');
+        document.getElementById('luckyGoldenStar').addEventListener('click', function () {
+          luckyStatus.textContent = 'Found it! Lucky year ahead 🌟';
+          setTimeout(function () { goToStage(12); }, 450);
+        });
+
+        /* STAGE 12: Two Truths & One Smile */
+        var truthBtns = document.querySelectorAll('.truth-reveal-btn');
+        var toStage13Btn = document.getElementById('toStage13Btn');
+        var truthCardsDone = 0;
+        truthBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (btn.classList.contains('selected')) return;
+            btn.classList.add('selected');
+            btn.textContent = btn.getAttribute('data-msg');
+            truthCardsDone += 1;
+            if (truthCardsDone === 3) {
+              toStage13Btn.disabled = false;
+              toStage13Btn.textContent = 'Continue ✨';
+            }
+          });
+        });
+        toStage13Btn.addEventListener('click', function () { goToStage(13); });
+
+        /* STAGE 13: Unlock the Vault (1 -> 2 -> 3) */
+        var lockBtns = document.querySelectorAll('.lock-btn');
+        var vaultStatus = document.getElementById('vaultStatus');
+        var nextLock = 1;
+        lockBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var num = Number(btn.getAttribute('data-lock'));
+            if (num === nextLock) {
+              btn.classList.add('unlocked');
+              btn.firstChild.textContent = '🔓';
+              nextLock += 1;
+              vaultStatus.textContent = nextLock <= 3 ? 'Lock ' + num + ' opened!' : 'Vault unlocked ✨';
+              if (nextLock > 3) setTimeout(function () { goToStage(14); }, 480);
+            } else if (num > nextLock) {
+              vaultStatus.textContent = 'Tap lock ' + nextLock + ' first!';
+            }
+          });
+        });
+
+        /* STAGE 14: Mirror of Compliments */
+        var compliments = [
+          'Your kindness makes everyone around you feel seen ✨',
+          'You\'re way stronger than the doubts you carry 💖',
+          'Being your brother by heart is a blessing I\'ll always treasure 🫂'
+        ];
+        var mirrorBox = document.getElementById('mirrorBox');
+        var toStage15Btn = document.getElementById('toStage15Btn');
+        var compIdx = 0;
+        mirrorBox.addEventListener('click', function () {
+          mirrorBox.textContent = compliments[compIdx % compliments.length];
+          compIdx += 1;
+          if (compIdx >= 3) {
+            toStage15Btn.disabled = false;
+            toStage15Btn.textContent = 'Continue ✨';
+          }
+        });
+        toStage15Btn.addEventListener('click', function () { goToStage(15); });
+
+        /* STAGE 15: 2s Hold to Seal the Bond */
+        function createHoldController(cfg) {
+          var isHolding = false, unlocked = false, progress = 0, lastTs = 0, raf = null, sparkleTimer = null;
+          function step(ts) {
+            if (unlocked) return;
+            if (!lastTs) lastTs = ts;
+            var dt = ts - lastTs;
+            lastTs = ts;
+            progress = isHolding ? Math.min(1, progress + dt / cfg.duration) : Math.max(0, progress - dt / 800);
+            cfg.ring.style.strokeDashoffset = (CIRCUMFERENCE * (1 - progress)).toFixed(2);
+            if (progress >= 1) {
+              unlocked = true; isHolding = false; cfg.btn.classList.remove('holding');
+              if (sparkleTimer) { clearInterval(sparkleTimer); sparkleTimer = null; }
+              cfg.status.textContent = cfg.successMsg;
+              spawnBurst(cfg.arena, 16);
+              setTimeout(cfg.onComplete, 760);
+              return;
+            }
+            if (isHolding || progress > 0) raf = requestAnimationFrame(step);
+            else { raf = null; lastTs = 0; }
+          }
+          function start(e) {
+            if (unlocked) return;
+            if (e.cancelable) e.preventDefault();
+            isHolding = true; cfg.btn.classList.add('holding'); lastTs = 0;
+            if (!raf) raf = requestAnimationFrame(step);
+            if (!sparkleTimer) { spawnBurst(cfg.arena, 2); sparkleTimer = setInterval(function () { spawnBurst(cfg.arena, 2); }, 190); }
+          }
+          function end() {
+            isHolding = false; cfg.btn.classList.remove('holding');
+            if (sparkleTimer) { clearInterval(sparkleTimer); sparkleTimer = null; }
+          }
+          cfg.btn.addEventListener('mousedown', start);
+          cfg.btn.addEventListener('mouseup', end);
+          cfg.btn.addEventListener('mouseleave', end);
+          cfg.btn.addEventListener('touchstart', start, { passive: false });
+          cfg.btn.addEventListener('touchend', end);
+          cfg.btn.addEventListener('touchcancel', end);
+          return {
+            reset: function () {
+              unlocked = false; isHolding = false; progress = 0; lastTs = 0;
+              if (sparkleTimer) { clearInterval(sparkleTimer); sparkleTimer = null; }
+              cfg.ring.style.strokeDashoffset = CIRCUMFERENCE.toFixed(2);
+              cfg.status.textContent = '';
+            }
+          };
+        }
+        var hold15 = createHoldController({
+          btn: document.getElementById('holdBtn15'),
+          ring: document.getElementById('ringProgress15'),
+          arena: document.getElementById('holdArena15'),
+          status: document.getElementById('holdStatus15'),
+          duration: 2000,
+          successMsg: 'Sealed forever 💖✨',
+          onComplete: function () { goToStage(16); }
+        });
+
+        /* STAGE 16: Secret Word */
+        var secretWord = document.getElementById('secretWord');
+        secretWord.addEventListener('click', function () { goToStage(17); });
+        secretWord.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goToStage(17); }
+        });
+
+        /* STAGE 17: Light the Lanterns */
+        var lanternBtns = document.querySelectorAll('.lantern-btn');
+        var lanternCounter = document.getElementById('lanternCounter');
+        var lanternsLit = 0;
+        lanternBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (btn.classList.contains('lit')) return;
+            btn.classList.add('lit');
+            lanternsLit += 1;
+            lanternCounter.textContent = lanternsLit + ' / 3 released';
+            if (lanternsLit === 3) setTimeout(function () { goToStage(18); }, 650);
+          });
+        });
+
+        /* STAGE 18: Our Promise Site */
+        var promiseCards = document.querySelectorAll('.promise-card');
+        var toStage19Btn = document.getElementById('toStage19Btn');
+        var promisesOpened = [false, false, false];
+        promiseCards.forEach(function (card, idx) {
+          var head = card.querySelector('.promise-head');
+          var pill = card.querySelector('.promise-pill');
+          head.addEventListener('click', function () {
+            if (!promisesOpened[idx]) {
+              promisesOpened[idx] = true;
+              card.classList.add('opened');
+              pill.textContent = 'Locked';
+            }
+            if (promisesOpened.every(Boolean)) {
+              toStage19Btn.disabled = false;
+              toStage19Btn.textContent = 'Seal Our Promises 🔒';
+            }
+          });
+        });
+        toStage19Btn.addEventListener('click', function () { goToStage(19); });
+
+        /* STAGE 19: Emoji-Safe Auto-Typing Letter */
+        var letterBox = document.getElementById('letterBox');
+        var skipTypingBtn = document.getElementById('skipTypingBtn');
+        var typingTimer = null, typingFinished = false;
+        var cursorEl = document.createElement('span');
+        cursorEl.className = 'cursor';
+        cursorEl.setAttribute('aria-hidden', 'true');
+
+        function renderFullLetter() {
+          if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+          typingFinished = true;
+          letterBox.innerHTML = '';
+          letterParagraphs.forEach(function (item) {
+            var p = document.createElement('p');
+            if (item.cls) p.className = item.cls;
+            p.textContent = item.text;
+            letterBox.appendChild(p);
+          });
+          skipTypingBtn.style.visibility = 'hidden';
+        }
+
+        function startTypewriter() {
+          if (typingTimer) clearTimeout(typingTimer);
+          typingFinished = false;
+          letterBox.innerHTML = '';
+          skipTypingBtn.style.visibility = 'visible';
+          var pIdx = 0, cIdx = 0, curP = null, chars = [];
+          function tick() {
+            if (typingFinished) return;
+            if (pIdx >= letterParagraphs.length) {
+              typingFinished = true;
+              if (cursorEl.parentNode) cursorEl.parentNode.removeChild(cursorEl);
+              skipTypingBtn.style.visibility = 'hidden';
+              return;
+            }
+            if (!curP) {
+              var item = letterParagraphs[pIdx];
+              curP = document.createElement('p');
+              if (item.cls) curP.className = item.cls;
+              letterBox.appendChild(curP);
+              chars = Array.from(item.text);
+              cIdx = 0;
+            }
+            if (cIdx < chars.length) {
+              var ch = chars[cIdx];
+              curP.appendChild(document.createTextNode(ch));
+              curP.appendChild(cursorEl);
+              cIdx += 1;
+              letterBox.scrollTop = letterBox.scrollHeight;
+              typingTimer = setTimeout(tick, (ch === '.' || ch === '!' || ch === '?') ? 105 : 22);
+            } else {
+              pIdx += 1; curP = null;
+              typingTimer = setTimeout(tick, 240);
+            }
+          }
+          typingTimer = setTimeout(tick, 260);
+        }
+
+        skipTypingBtn.addEventListener('click', renderFullLetter);
+        document.getElementById('lightUpBtn').addEventListener('click', function () {
+          if (typingTimer) clearTimeout(typingTimer);
+          goToStage(20);
+        });
+
+        /* STAGE 20: Replay Journey */
+        document.getElementById('replayBtn').addEventListener('click', function () {
+          caughtCount = 0; starCounter.textContent = '0 / 3 caught';
+          catchStars.forEach(function (st) { st.classList.remove('caught'); });
+          banterMeBtn.style.transform = ''; banterTease.textContent = '';
+          truthsRevealed = 0; truthList.innerHTML = ''; toStage5Btn.disabled = true; toStage5Btn.textContent = 'Reveal All 3 Truths';
+          sparkOrbs.forEach(function (o) { o.classList.remove('revealed'); o.textContent = '✦'; });
+          vibePills.forEach(function (p) { p.classList.remove('selected'); });
+          toStage6Btn.disabled = true; toStage6Btn.textContent = 'Pick a vibe badge';
+          giftsOpened = [false, false, false];
+          giftBoxes.forEach(function (box, idx) {
+            box.classList.remove('opened');
+            box.querySelector('.gift-icon').textContent = '🎁';
+            box.querySelector('.gift-label').textContent = 'Box ' + (idx + 1);
+          });
+          toStage7Btn.disabled = true; toStage7Btn.textContent = 'Open All 3 Boxes';
+          heartStatus.textContent = 'Tap the glowing heart ✨';
+          mistCleared = 0; mistReveal.classList.remove('show'); toStage9Btn.disabled = true; toStage9Btn.textContent = 'Clear All 3 Orbs';
+          mistOrbs.forEach(function (o) { o.classList.remove('cleared'); });
+          document.querySelectorAll('#stage9 .choice-card').forEach(function (c) { c.classList.remove('selected'); });
+          bondSlider.value = '50'; bondReadout.textContent = '50%'; bondReadout.classList.remove('infinite'); toStage11Btn.disabled = true;
+          luckyStatus.textContent = 'Spot the golden glow ✨';
+          truthCardsDone = 0; toStage13Btn.disabled = true; toStage13Btn.textContent = 'Reveal All 3 Cards';
+          truthBtns.forEach(function (b, idx) { b.classList.remove('selected'); b.textContent = 'Tap to reveal card ' + (idx + 1); });
+          nextLock = 1; vaultStatus.textContent = '';
+          lockBtns.forEach(function (b, idx) { b.classList.remove('unlocked'); b.firstChild.textContent = '🔒'; b.querySelector('span').textContent = String(idx + 1); });
+          compIdx = 0; mirrorBox.textContent = 'Tap to see a truth ✨'; toStage15Btn.disabled = true; toStage15Btn.textContent = 'See 3 Compliments';
+          hold15.reset();
+          lanternsLit = 0; lanternCounter.textContent = '0 / 3 released';
+          lanternBtns.forEach(function (b) { b.classList.remove('lit'); });
+          promisesOpened = [false, false, false];
+          promiseCards.forEach(function (c) { c.classList.remove('opened'); c.querySelector('.promise-pill').textContent = 'Open'; });
+          toStage19Btn.disabled = true; toStage19Btn.textContent = 'Seal Our Promises 🔒';
+          rockets = []; sparks = [];
+          goToStage(1);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
